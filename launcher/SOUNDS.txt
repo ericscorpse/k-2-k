@@ -1,0 +1,217 @@
+K_2_K sounds
+
+LOW MACHINERY
+    1  Dice Bass
+    2  Torn Every Four
+    3  Sixteenth Rot
+    4  Dotted Gutter
+    5  Diesel Growl
+    6  Piston Sequence
+    7  Oil Slick
+    8  Left Boot Right
+    9  Coal Chute
+   10  Forklift
+   11  Loose Belt
+   12  Tremor Line
+   13  Bad Ground
+   14  Corroded Triplet
+   15  Sump Gate
+   16  Random Amperage
+   17  Grind Cycle
+   18  Undertaker Walk
+   19  Spasm Bass
+   20  Rust Rotation
+   21  Hydraulic Lung
+   22  Slipping Gear
+   23  Kill Switch
+   24  Low Orbit Crane
+   25  Meat Conveyor
+   26  Drunk Subway
+   27  Fault Current
+   28  Two Fists
+   29  Slag Pump
+   30  Cable Snap Bass
+   31  Pressure Loop
+   32  Bone Mill
+   33  Swallow The Beat
+   34  Ninety Tons
+   35  Diesel Dice
+   36  Black Ice Road
+   37  Chain Reaction
+   38  Basement Ritual
+   39  Failing Heart
+   40  Undertow
+
+BROKEN SEQUENCES
+   41  Arc Welder
+   42  Tritone Lottery
+   43  Wasp Telegraph
+   44  Razor Line
+   45  Melted Arcade
+   46  Glass Dice
+   47  Panic Sequence
+   48  Wire Tap
+   49  Cathode Scream
+   50  Ghost Modem
+   51  Four Way Razor
+   52  Voltage Whip
+   53  Severed Hymn
+   54  Shrapnel
+   55  Ratchet Choir
+   56  Neon Stutter
+   57  Lead In The Tap
+   58  Cracked Code
+   59  Sync Banshee
+   60  Needle Rain
+   61  Bitten Sequence
+   62  Exit Wound
+   63  Fallen Satellite
+   64  Machine Prayer
+   65  Bad Escapement
+   66  Scissor Pattern
+   67  Overbite
+   68  Glass Cutter
+   69  Panic Line
+   70  Contaminated
+   71  Soldering Iron
+   72  Hacksaw Hymn
+   73  Zero Hour Arp
+   74  Twitch Lead
+   75  Slow Electrocute
+
+THINGS THAT EVOLVE
+   76  Dead Cathedral
+   77  Rust Never Rests
+   78  Reactor Four
+   79  Reactor Breathes
+   80  Sleepwalk City
+   81  Grave Swell
+   82  Pripyat Dawn
+   83  Lights Going Out
+   84  Mourning Shift
+   85  Black Snow
+   86  Tectonic Hymn
+   87  Rain On Reactor
+   88  Sinking Ferry
+   89  Nerve Gas
+   90  Phantom Shift
+   91  Moths In Wire
+   92  Sediment
+   93  Colony Collapse
+   94  Long Exposure
+   95  Ventilator
+   96  Hollow Saints
+   97  Asbestos Sky
+   98  Rad Lullaby
+   99  Low Mass
+  100  Decay Field
+  101  Last Factory
+  102  Morgue Light
+  103  Tide Of Static
+  104  Half Life
+  105  Iron Curtain
+  106  Sulphur Rain
+  107  Abandoned Ward
+  108  Geiger Garden
+  109  Smoke Stack
+  110  Ashes Ashes
+
+NOISE WITH A PULSE
+  111  Static Tango
+  112  Riveter
+  113  Press Room
+  114  Broken Hat Man
+  115  Sandblaster
+  116  Tooth And Drum
+  117  Geiger Polka
+  118  Furnace Feet
+  119  Shortwave Riot
+  120  Panel Beater
+  121  Snake Oil Shaker
+  122  Tape Shredder
+  123  Night Shift Loop
+  124  Locust Engine
+  125  Dust Sampler
+  126  Blown Substation
+  127  Coin Eater
+  128  Steam Clock
+  129  Bad Transmission
+  130  Skeleton Crew
+  131  Voltage Lottery
+  132  Concrete Saw
+  133  Ghost In Turbine
+  134  Metal Hail
+  135  Four On Skull
+
+THROWN METAL
+  136  Falling Scaffold
+  137  Prayer Wheel
+  138  Loose Manhole
+  139  Swinging Hooks
+  140  Anvil Roulette
+  141  Bell Fever
+  142  Knife Drawer
+  143  Church Of Noise
+  144  Warped Vibes
+  145  Pendulum Blade
+  146  Shattered Clock
+  147  Scaffold
+  148  Haunted Forge
+  149  Chime Of Errors
+  150  Rail Yard 3AM
+  151  Tubular Hell
+  152  Hammer Random
+  153  Glass Factory
+  154  Frozen Pylon
+  155  Crowbar
+  156  Ship Hull
+  157  Gamelan Of Bolts
+  158  Chandelier Fall
+  159  Tin Roof
+  160  Electric Fence
+
+WHOLE MACHINES
+  161  Conveyor Belt
+  162  Factory Floor
+  163  Dying Mainframe
+  164  Slaughterhouse 9
+  165  Meltdown
+  166  Core Breach
+  167  Robot Autopsy
+  168  Hostile Lobby
+  169  Decommissioned
+  170  Alarm Fatigue
+  171  Broken Robot
+  172  Vent Shaft
+  173  Riot Weather
+  174  Warp Core Leak
+  175  Assembly Line
+  176  Hard Drive Death
+  177  Quarantine
+  178  Chaos Budget
+  179  Elevator To Hell
+  180  Total Collapse
+
+DRUM KITS
+  181  Scrapyard Kit
+  182  Scrapyard Room
+  183  Scrapyard Crushe
+  184  Scrapyard Down
+  185  Riot Kit
+  186  Riot Room
+  187  Riot Crushed
+  188  Riot Down
+  189  Bunker Kit
+  190  Bunker Room
+  191  Bunker Crushed
+  192  Bunker Down
+  193  Forge Kit
+  194  Forge Room
+  195  Forge Crushed
+  196  Forge Down
+
+SPLITS AND THE BLANK
+  197  Kick Below Dice
+  198  Noise Under Bell
+  199  Init Saw
+

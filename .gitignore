@@ -1,0 +1,8 @@
+build/
+dist/
+__pycache__/
+factory/names.json
+*.krz
+*.KRZ
+launcher/ROMs/*
+!launcher/ROMs/README.txt
